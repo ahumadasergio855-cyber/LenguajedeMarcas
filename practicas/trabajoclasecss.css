@@ -1,0 +1,218 @@
+html,
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+body{
+    background-image:url("../imagenes/banner-inazuma.png");
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Times New Roman", Times, serif;
+} 
+nav {
+    display: flex;
+    align-items: center ;
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0;
+    padding: 0;
+
+    background: linear-gradient(
+        to bottom,
+        #732b00,
+        #4a1a00);
+
+   
+    justify-content: space-evenly;
+}
+main {
+    padding: 40px 0;
+}
+
+/* Caja central */
+.contenido {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    background-color: rgba(232, 91, 25, 0.92);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.imagen-contenido {
+    display: block;
+
+    width: calc(100% - 10px);
+    height: 250px;
+
+    margin: 20px 5px;
+
+    object-fit: cover;
+}
+
+/* COLORES DE LOS ENLACES*/
+a:link {
+    color: #ffb347;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+
+}
+
+a:hover {
+    color: #fff;
+    background-color: #c94708;
+    padding: 2px 6px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #ffd700;
+}
+
+a:active {
+    color: #ffffff;
+}
+
+
+
+/* PIE DE PÁGINA */
+
+footer {
+    background:linear-gradient(
+        to bottom,
+        #732b00,
+        #4a1a00);
+
+    color: white;
+    padding:40px;
+    text-align: center;
+    margin-top:30px;
+}
+
+@font-face {
+    font-family: 'inazuma';
+    src: url('../tipografia/InazumaEleven.ttf') format('truetype');
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'inazuma', sans-serif;
+}
+
+/** TABLA PERSONALIZADA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td , th {
+    border :5px solid #4a1a00;
+    padding: 12px;
+    text-align: center;
+
+}
+
+th {
+    background-color: #4a1a00;
+    font-weight: bold;
+    color : white;
+}
+
+caption{
+    font-size: 1.1em;
+    padding : 10px;
+    color: #black;
+    text-align: center;
+
+}
+
+em {
+    font-style: normal;
+    font-size:1.1em;
+    color: #black;
+    font-weight: bold ;
+}
+
+button[type="submit"]{
+   background-color: #orange;
+   color:red;
+   border-radius: 25px;
+   padding: 12px 25px;
+   cursor: pointer;
+}
+
+button[type="reset"]{
+   background-color: #orange;
+   color:red;
+   border-radius: 25px;
+   padding: 12px 25px;
+   cursor: pointer;
+}
+
+fieldset {
+    border : 5px solid #000;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+legend{
+    background-color: #000;
+    color:white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size:0.9em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+blockquote {
+    border-left: 4px solid #000;
+    padding: 15px 25 px;
+    margin : 25px;
+    font-style: italic;
+}
+
+blockquote details {
+    margin-top: 10px;
+    font-style: normal;
+}
+
+blockquote details summary {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.90em;
+    letter-spacing: 1px;
+    padding: 6px 0;
+}
+
+h3{
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/** video css */
+video {
+    display: block;
+    margin: 30 px auto;
+    max-width: 80%;
+    border: 5px solid #000;
+    border-radius: 15px;
+}
+.video-container {
+    display: flex;
+    justify-content: center;
+}
